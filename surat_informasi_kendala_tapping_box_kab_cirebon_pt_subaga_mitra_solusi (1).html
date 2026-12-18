@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="id" style="--doc-pad-x: 64px; --doc-pad-right: 64px; --doc-top: 8px; --doc-ft-pad: 42px; --doc-font: 10pt; --doc-lh: 1.45; --tbl-pad-y: 6px; --tbl-font: 9.2pt; --doc-scale: 1;">
+<head>
+<meta charset="utf-8">
+<title>Surat Informasi Kendala Tapping Box - Kab. Cirebon | PT Subaga Mitra Solusi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+@page{size:A4;margin:0}
+:root{
+  --doc-pad-x:64px;
+  --doc-pad-right:64px;
+  --doc-top:8px;
+  --doc-ft-pad:42px;
+  --doc-font:10pt;
+  --doc-lh:1.45;
+  --tbl-pad-y:6px;
+  --tbl-font:9.2pt;
+  --doc-scale:1;
+  --subaga-red:#ec3237;
+  --subaga-orange:#f69633;
+  --navy:#0F294A;
+}
+body{margin:0;background:#8a8a8a;font-family:"Times New Roman","Liberation Serif",Times,serif;font-size:var(--doc-font);color:#000}
+
+/* Toolbar matching MOM_Subaga concept */
+#tb{position:sticky;top:0;z-index:20;background:#222;padding:8px 10px;text-align:center;font:13px Arial,sans-serif;color:#ddd;box-shadow:0 2px 8px #0005}
+#tb .tb-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px;margin-bottom:4px}
+#tb .tb-row:last-of-type{margin-bottom:0}
+#tb button{font:600 12.5px Arial,sans-serif;margin:1px;padding:6px 10px;border:0;border-radius:5px;background:#f69633;color:#000;cursor:pointer;transition:opacity .15s,transform .05s,background .15s}
+#tb button:hover{opacity:.92}
+#tb button:active{transform:translateY(1px)}
+#tb button.g{background:#e5e5e5;color:#111}
+#tb button.fmt{background:#374151;color:#fff;min-width:32px;padding:6px 9px;border:1px solid #4b5563}
+#tb button.fmt:hover{background:#4b5563}
+#tb button.fmt.active{background:#f69633;color:#000;border-color:#f69633}
+#tb button.pv-btn{background:#ffedd5;color:#9a3412;border:1px solid #f69633}
+#tb button.pv-btn:hover{background:#fed7aa}
+#tb .sep{display:inline-block;width:1px;height:20px;background:#555;vertical-align:middle;margin:0 5px}
+#tb small{display:block;margin-top:4px;color:#bbb;font-size:11.5px}
+
+/* Main A4 Page Container */
+#doc{padding:14px 0 36px}
+.page{width:794px;min-height:1122px;margin:0 auto 16px;background:#fff;display:flex;flex-direction:column;box-shadow:0 2px 12px #0006;position:relative;color:#000}
+.hd{height:38px;background:linear-gradient(#ec3237 0 6px,#f69633 6px);flex-shrink:0}
+.logo-wrap{padding:12px 0 0 27px;flex-shrink:0}
+.logo{display:block;width:196px;height:75px;object-fit:contain}
+.content{flex:1;margin-top:var(--doc-top);padding:0 var(--doc-pad-right) 18px var(--doc-pad-x);font-size:var(--doc-font);line-height:var(--doc-lh);zoom:var(--doc-scale,1);color:#000}
+.ft{text-align:center;font-size:9.8pt;line-height:15.5px;padding:10px 40px var(--doc-ft-pad);flex-shrink:0;color:#000}
+
+/* Letter Metadata */
+.meta-tbl{width:100%;border-collapse:collapse;margin-top:4px;margin-bottom:14px}
+.meta-tbl td{padding:1.5px 0;vertical-align:top;font-size:var(--doc-font);line-height:1.4;color:#000}
+.meta-lbl{width:78px}
+.meta-sep{width:12px;text-align:center}
+.meta-val{width:52%}
+.meta-date{text-align:right;white-space:nowrap;padding-left:12px}
+
+/* Recipient & Paragraphs */
+.recipient{margin:8px 0 14px;line-height:1.42;color:#000}
+.salutation{margin:0 0 8px;color:#000}
+.body-p{margin:0 0 12px;text-align:justify;line-height:var(--doc-lh);color:#000}
+.closing-p{margin:10px 0 0;text-align:justify;line-height:var(--doc-lh);color:#000}
+.closing-p + .closing-p{margin-top:8px}
+
+/* Data Table - Office standard black body text */
+.tbl-wrap{margin:10px 0 14px;position:relative}
+table.wp-tbl{width:100%;border-collapse:collapse;table-layout:fixed;font-size:var(--tbl-font);line-height:1.34;color:#000}
+table.wp-tbl thead th{background:#0F294A;color:#fff;font-weight:bold;padding:7px 6px;border:1px solid #0F294A;text-align:center;vertical-align:middle}
+table.wp-tbl tbody td{padding:var(--tbl-pad-y) 6px;border:1px solid #cbd5e1;vertical-align:top;position:relative;word-wrap:break-word;overflow-wrap:break-word;color:#000;font-weight:normal}
+table.wp-tbl tbody tr:nth-child(odd) td{background:#ffffff}
+table.wp-tbl tbody tr:nth-child(even) td{background:#f8fafc}
+table.wp-tbl thead th{position:relative}
+table.wp-tbl .col-no{text-align:center}
+table.wp-tbl .col-nama{text-align:left}
+table.wp-tbl .col-alamat{text-align:left}
+table.wp-tbl .col-status{text-align:left}
+table.wp-tbl thead th.col-status{color:#fff}
+table.wp-tbl tbody td.col-status{color:#000}
+table.wp-tbl .col-rekom{text-align:left;padding-right:18px}
+
+/* Column resize handles (fitur tarik kolom) */
+.col-resizer{position:absolute;top:0;right:-4px;width:8px;height:100%;cursor:col-resize;z-index:5;user-select:none;touch-action:none}
+.col-resizer::after{content:'';position:absolute;top:15%;bottom:15%;left:3px;width:2px;border-radius:2px;background:transparent;transition:background .12s}
+table.wp-tbl thead th:hover .col-resizer::after,.col-resizer.dragging::after{background:#f69633}
+body.col-resizing{cursor:col-resize!important;user-select:none!important}
+
+/* Per-row delete button */
+.row-del{position:absolute;right:2px;top:3px;width:16px;height:16px;border:0;border-radius:50%;background:#dc2626;color:#fff;font:bold 11px/16px Arial,sans-serif;text-align:center;padding:0;cursor:pointer;opacity:0;transition:opacity .12s}
+table.wp-tbl tbody tr:hover .row-del,.row-del:focus{opacity:.92}
+.row-del:hover{background:#991b1b}
+
+/* Signature block */
+.sig-wrap{display:flex;justify-content:flex-end;margin-top:26px;break-inside:avoid;page-break-inside:avoid}
+.sig-box{width:240px;text-align:left;line-height:1.42;color:#000}
+.sig-space{position:relative;height:74px;display:flex;align-items:center;justify-content:flex-start;margin:4px 0}
+.sig-space img{max-height:70px;max-width:190px;object-fit:contain;display:block}
+.sig-controls{display:inline-flex;gap:4px;align-items:center}
+.sig-btn{font:11px Arial,sans-serif;padding:3px 7px;border:1px dashed #94a3b8;background:#f8fafc;color:#475569;border-radius:4px;cursor:pointer}
+.sig-btn:hover{background:#ffedd5;border-color:#f69633;color:#9a3412}
+.sig-btn.del{border-style:solid;border-color:#fecaca;background:#fef2f2;color:#b91c1c}
+
+/* Editable Affordances */
+[contenteditable]{outline:0;border-radius:2px}
+[contenteditable]:hover{background:#fff3e0}
+[contenteditable]:focus{background:#fff8ee;box-shadow:0 0 0 1px #f69633}
+table.wp-tbl thead th[contenteditable]:hover{background:#1e3a5f}
+table.wp-tbl thead th[contenteditable]:focus{background:#1e3a5f;box-shadow:inset 0 0 0 2px #f69633}
+
+/* Inline table actions */
+.tbl-actions{margin:4px 0 8px;display:flex;gap:6px;align-items:center;font:11.5px Arial,sans-serif}
+.tbl-actions button{font:600 11.5px Arial,sans-serif;padding:4px 9px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;color:#1e293b;cursor:pointer}
+.tbl-actions button:hover{background:#ffedd5;border-color:#f69633;color:#9a3412}
+
+/* Print container (populated dynamically for clean multi-page A4 PDF) */
+#printContainer{display:none}
+
+/* Preview PDF Modal */
+#pvModal{display:none;position:fixed;inset:0;z-index:100;background:#111827eb;flex-direction:column;font-family:Arial,sans-serif}
+#pvModal.open{display:flex}
+#pvBar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:#1f2937;color:#f3f4f6;border-bottom:1px solid #374151;flex-wrap:wrap}
+.pv-title{font-weight:700;font-size:13.5px;display:flex;align-items:center;gap:8px}
+.pv-badge{background:#f69633;color:#111;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px}
+.pv-group{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+#pvBar button{font:600 12px Arial,sans-serif;padding:6px 10px;border:0;border-radius:5px;background:#374151;color:#fff;cursor:pointer}
+#pvBar button:hover{background:#4b5563}
+#pvBar button.primary{background:#f69633;color:#000}
+#pvBar button.primary:hover{background:#fb923c}
+#pvBar button.danger{background:#dc2626;color:#fff}
+#pvBar button.active{background:#ffedd5;color:#9a3412}
+#pvZoomLbl{font-size:12px;min-width:44px;text-align:center;color:#e5e7eb}
+#pvBody{flex:1;display:flex;min-height:0;overflow:hidden}
+#pvSide{width:258px;flex-shrink:0;background:#1e293b;color:#e2e8f0;padding:12px;overflow-y:auto;border-right:1px solid #334155;font-size:12px}
+#pvSide h5{margin:10px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#f69633}
+#pvSide h5:first-child{margin-top:0}
+.pv-ctrl{margin-bottom:9px}
+.pv-ctrl label{display:flex;justify-content:space-between;margin-bottom:2px;color:#cbd5e1}
+.pv-ctrl input[type=range]{width:100%;accent-color:#f69633;cursor:pointer}
+.pv-ctrl-note{font-size:11px;color:#94a3b8;line-height:1.4;margin-top:8px;border-top:1px solid #334155;padding-top:8px}
+#pvViewport{flex:1;overflow:hidden;position:relative;cursor:grab;background:#475569;background-image:radial-gradient(#64748b 1px,transparent 1px);background-size:20px 20px}
+#pvViewport.dragging{cursor:grabbing}
+#pvStage{transform-origin:0 0;position:absolute;left:0;top:0;padding:24px;display:flex;flex-direction:column;gap:20px;align-items:center}
+#pvStage .page{margin:0;box-shadow:0 8px 30px #0008;height:1122px;max-height:1122px;overflow:hidden}
+#pvStage.show-guides .content{outline:1px dashed #3b82f688}
+#pvStage.show-guides .ft{outline:1px dashed #ef444488}
+
+@media print{
+  html,body{background:#fff!important;margin:0!important;padding:0!important;width:794px}
+  .noprint,#tb,#pvModal,#doc{display:none!important}
+  #printContainer{display:block!important;margin:0!important;padding:0!important}
+  #printContainer .page{width:794px!important;height:1122px!important;min-height:1122px!important;max-height:1122px!important;margin:0!important;box-shadow:none!important;overflow:hidden!important;break-after:page;page-break-after:always}
+  #printContainer .page:last-child{break-after:auto;page-break-after:auto}
+  [contenteditable]:hover,[contenteditable]:focus{background:none!important;box-shadow:none!important}
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+}
+</style>
+</head>
+<body>
+
+<div id="tb" class="noprint">
+  <div class="tb-row">
+    <button type="button" class="fmt" id="btnBold" title="Tebal / Bold (Ctrl+B)" onmousedown="event.preventDefault()" onclick="execFmt('bold')"><b>B</b></button>
+    <button type="button" class="fmt" id="btnItalic" title="Miring / Italic (Ctrl+I)" onmousedown="event.preventDefault()" onclick="execFmt('italic')"><i>I</i></button>
+    <button type="button" class="fmt" id="btnUnderline" title="Garis Bawah / Underline (Ctrl+U)" onmousedown="event.preventDefault()" onclick="execFmt('underline')"><u>U</u></button>
+    <span class="sep"></span>
+    <button type="button" class="fmt" id="btnAlignLeft" title="Rata Kiri" onmousedown="event.preventDefault()" onclick="applyAlign('left')">≡ Kiri</button>
+    <button type="button" class="fmt" id="btnAlignCenter" title="Rata Tengah" onmousedown="event.preventDefault()" onclick="applyAlign('center')">☰ Tengah</button>
+    <button type="button" class="fmt" id="btnAlignRight" title="Rata Kanan" onmousedown="event.preventDefault()" onclick="applyAlign('right')">≡ Kanan</button>
+    <button type="button" class="fmt" id="btnAlignJustify" title="Rata Kiri-Kanan (Justify)" onmousedown="event.preventDefault()" onclick="applyAlign('justify')">▤ Rata</button>
+    <span class="sep"></span>
+    <button type="button" class="g" onclick="addRow()">+ Tambah Baris</button>
+    <button type="button" class="g" onclick="removeLastRow()">Hapus Baris Terakhir</button>
+    <button type="button" class="g" onclick="renumberRows()">Urutkan No.</button>
+    <button type="button" class="g" onclick="document.getElementById('sigInput').click()">Upload TTD</button>
+    <input type="file" id="sigInput" accept="image/*" style="display:none" onchange="handleSigUpload(event)">
+    <span class="sep"></span>
+    <button type="button" class="pv-btn" onclick="openPdfPreview()">Preview PDF</button>
+    <button type="button" onclick="printPdf()">Unduh PDF</button>
+    <button type="button" class="g" onclick="exportWord()">Word</button>
+    <button type="button" class="g" onclick="exportHtml()">HTML</button>
+  </div>
+  <small>Blok teks lalu klik <b>B</b> (tebal), <b>I</b> (miring), <b>U</b> (garis bawah), atau pilih tombol <b>Perataan</b> (Kiri/Tengah/Kanan/Rata) seperti di Word/Office. Klik teks mana saja untuk mengedit langsung.</small>
+</div>
+
+<div id="doc">
+  <div class="page" id="sourcePage">
+    <div class="hd"></div>
+    <div class="logo-wrap">
+      <img class="logo" id="logoImg" src="data:image/png;base64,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" alt="Subaga Mitra Solusi">
+    </div>
+
+    <div class="content" id="letterContent">
+      <table class="meta-tbl" id="metaTbl">
+        <tr>
+          <td class="meta-lbl" contenteditable="true">Nomor</td>
+          <td class="meta-sep" contenteditable="true">:</td>
+          <td class="meta-val" contenteditable="true">238/SMS/SI/X/2025</td>
+          <td class="meta-date" contenteditable="true">Tangerang, 18 November 2026</td>
+        </tr>
+        <tr>
+          <td class="meta-lbl" contenteditable="true">Lampiran</td>
+          <td class="meta-sep" contenteditable="true">:</td>
+          <td class="meta-val" colspan="2" contenteditable="true">1 (Satu)</td>
+        </tr>
+        <tr>
+          <td class="meta-lbl" contenteditable="true">Perihal</td>
+          <td class="meta-sep" contenteditable="true">:</td>
+          <td class="meta-val" colspan="2" contenteditable="true"><b>Informasi Kendala Tapping Box</b></td>
+        </tr>
+      </table>
+
+      <div class="recipient" id="recipientBlock" contenteditable="true">
+        Kepada Yth.<br>
+        <b>Kepala Badan Pendapatan Daerah Kabupaten Cirebon</b><br>
+        Jl. Sunan Ampel No. 1, Sumber, Kec. Sumber,<br>
+        Kabupaten Cirebon, Jawa Barat 45611
+      </div>
+
+      <p class="salutation" id="salutationBlock" contenteditable="true">Dengan hormat,</p>
+
+      <p class="body-p" id="openingBlock" style="text-align:justify" contenteditable="true">Berdasarkan Surat Perjanjian Kerja Sama antara Badan Pendapatan Daerah Kabupaten Cirebon dan Bank BJB Cabang Sumber dengan PT. Subaga Mitra Solusi Nomor: <b>004/SPK/HKE-DJ2/2020, 026/SPK/HKE-DJ2/2022, dan 006/SPK/IWB-DJ2/2025</b>, serta menindaklanjuti hasil kegiatan monitoring penggunaan Alat Perekam Data Transaksi Usaha Wajib Pajak (Tapping Box), bersama ini kami sampaikan informasi beberapa kendala di lapangan dengan rincian sebagai berikut:</p>
+
+      <div class="tbl-wrap">
+        <table class="wp-tbl" id="wpTable">
+          <colgroup id="wpColgroup">
+            <col style="width:6%">
+            <col style="width:24%">
+            <col style="width:28%">
+            <col style="width:20%">
+            <col style="width:22%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th class="col-no" style="text-align:center" contenteditable="true">No.</th>
+              <th class="col-nama" style="text-align:center" contenteditable="true">Nama Wajib Pajak</th>
+              <th class="col-alamat" style="text-align:center" contenteditable="true">Alamat</th>
+              <th class="col-status" style="text-align:center" contenteditable="true">Status Kendala</th>
+              <th class="col-rekom" style="text-align:center" contenteditable="true">Rekomendasi Tindak Lanjut</th>
+            </tr>
+          </thead>
+          <tbody id="wpBody">
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">1</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Hotel Srikandi</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Tuparev No. 46, Sutawinangun, Kec. Kedawung, Kabupaten Cirebon, Jawa Barat 45153</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Wajib Pajak Tutup Permanen</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Penggantian Wajib Pajak<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">2</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>RM. Lombok Idjo</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Raya Tuparev, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Wajib Pajak Tutup Permanen</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Penggantian Wajib Pajak<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">3</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Diva Karaoke Apita Tower</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Raya Tuparev, Kec. Kedawung, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Wajib Pajak Tutup Permanen</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Penggantian Wajib Pajak<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">4</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>PT. Satu Yaba Utama (Sayaba)</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Pilang Raya, Kec. Kedawung, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">5</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>PT. Darbeni Bangun Karya / Parkir RSUD Waled</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Prabu Kian Santang No. 4, Kec. Waled, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">6</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Hotel Koening</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Raya Tuparev No. 83, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">7</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Hotel Qintani</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Kepodang, Sutawinangun, Kec. Kedawung, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">8</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Black Eagle</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Ruko Soho Patra Park, Jl. Tuparev No. D.04 Blok D.01, Kec. Kedawung, Kabupaten Cirebon, Jawa Barat 45153</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">9</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Cafe Kapuas</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Raya Gronggong, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">10</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Pesona Pandang</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Trusmi Kulon, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">11</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Pondok Dahar H. Djaja 2</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Dewi Sartika, Kec. Sumber, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Penggunaan Alat oleh Wajib Pajak Tidak Maksimal</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Imbauan Terkait Pemakaian Alat<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">12</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>RM. Sayur Asem Suta</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Wiratama No. 45, Kec. Kedawung, Kabupaten Cirebon</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Penggunaan Alat oleh Wajib Pajak Tidak Maksimal</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Imbauan Terkait Pemakaian Alat<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">13</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>Emirates / Tenis Lapang</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Tuparev No. 80, Pilangsari, Kec. Kedawung, Kabupaten Cirebon, Jawa Barat 45153</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Penggunaan Alat oleh Wajib Pajak Tidak Maksimal</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Imbauan Terkait Pemakaian Alat<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          <tr>
+            <td class="col-no" style="text-align:center" contenteditable="true">14</td>
+            <td class="col-nama" style="text-align:left" contenteditable="true"><b>RM. Riswan</b></td>
+            <td class="col-alamat" style="text-align:left" contenteditable="true">Jl. Ki Gede Mayung RT. 06/RW. 17, Sambeng, Kec. Gunungjati, Kabupaten Cirebon, Jawa Barat 45151</td>
+            <td class="col-status" style="text-align:left" contenteditable="true">Penggunaan Alat oleh Wajib Pajak Tidak Maksimal</td>
+            <td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Imbauan Terkait Pemakaian Alat<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>
+          </tr>
+          </tbody>
+        </table>
+        <div class="tbl-actions noprint">
+          <button type="button" onclick="addRow()">+ Tambah Baris</button>
+          <button type="button" onclick="renumberRows()">Urutkan Nomor</button>
+          <button type="button" onclick="resetColWidths()">Reset Lebar Kolom</button>
+          <span style="color:#64748b">Total: <b id="rowCountLbl">14</b> data wajib pajak · Seret garis pembatas judul kolom untuk mengatur lebar</span>
+        </div>
+      </div>
+
+      <div id="closingBlock">
+        <p class="closing-p" style="text-align:justify" contenteditable="true">Terkait perihal tersebut di atas, kami mohon bantuan dan arahan dari Badan Pendapatan Daerah Kabupaten Cirebon untuk tindak lanjut penyelesaian kendala dimaksud.</p>
+        <p class="closing-p" style="text-align:justify" contenteditable="true">Demikian surat informasi ini kami sampaikan. Atas perhatian dan kerja samanya, kami ucapkan terima kasih.</p>
+      </div>
+
+      <div class="sig-wrap" id="sigBlock">
+        <div class="sig-box">
+          <div contenteditable="true">Hormat kami,</div>
+          <div contenteditable="true"><b>PT. Subaga Mitra Solusi</b></div>
+          <div class="sig-space" id="sigSpace">
+            <img id="sigImg" src="" alt="Tanda Tangan" style="display:none">
+            <div class="sig-controls noprint" id="sigControls">
+              <button type="button" class="sig-btn" onclick="document.getElementById('sigInput').click()">+ Upload TTD</button>
+              <button type="button" class="sig-btn del" id="sigDelBtn" style="display:none" onclick="clearSig()">Hapus</button>
+            </div>
+          </div>
+          <div contenteditable="true"><b><u>Yuli Prastowo, SE</u></b></div>
+          <div contenteditable="true">Direktur Utama</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ft" id="footerBlock" style="text-align:center" contenteditable="true">Ruko L’agricola Blok B No 15 – 16 Jl. Raya Curug Sangereng Kecamatan Kelapa Dua Kabupaten Tangerang<br>Gading Serpong 15810 Tangerang Telp : 021-59993930 - 59995470</div>
+  </div>
+</div>
+
+<!-- Dynamic paginated container for window.print() -->
+<div id="printContainer"></div>
+
+<!-- Preview PDF Modal -->
+<div id="pvModal" class="noprint" role="dialog" aria-modal="true" aria-label="Preview PDF">
+  <div id="pvBar">
+    <div class="pv-title">Preview PDF (A4) <span class="pv-badge" id="pvPageCount">1 Hal</span></div>
+    <div class="pv-group">
+      <button type="button" onclick="zoomPv(-0.1)">−</button>
+      <span id="pvZoomLbl">85%</span>
+      <button type="button" onclick="zoomPv(0.1)">+</button>
+      <button type="button" onclick="fitPvZoom()">Pas</button>
+      <button type="button" id="btnGuides" onclick="toggleGuides()">Garis Bantu</button>
+    </div>
+    <div class="pv-group">
+      <button type="button" class="primary" onclick="printPdf()">Unduh PDF</button>
+      <button type="button" onclick="exportWord()">Word</button>
+      <button type="button" class="danger" onclick="closePdfPreview()">Tutup</button>
+    </div>
+  </div>
+  <div id="pvBody">
+    <div id="pvSide">
+      <h5>Tata Letak Halaman</h5>
+      <div class="pv-ctrl">
+        <label>Margin Kiri/Kanan <span id="lblPadX">64px</span></label>
+        <input type="range" id="rngPadX" min="36" max="100" value="64" oninput="updateLayout()">
+      </div>
+      <div class="pv-ctrl">
+        <label>Jarak Atas Isi <span id="lblTop">8px</span></label>
+        <input type="range" id="rngTop" min="-8" max="40" value="8" oninput="updateLayout()">
+      </div>
+      <div class="pv-ctrl">
+        <label>Padding Bawah Footer <span id="lblFtPad">42px</span></label>
+        <input type="range" id="rngFtPad" min="20" max="80" value="42" oninput="updateLayout()">
+      </div>
+
+      <h5>Tipografi &amp; Tabel</h5>
+      <div class="pv-ctrl">
+        <label>Ukuran Huruf Surat <span id="lblFont">10pt</span></label>
+        <input type="range" id="rngFont" min="8.5" max="12" step="0.25" value="10" oninput="updateLayout()">
+      </div>
+      <div class="pv-ctrl">
+        <label>Spasi Baris <span id="lblLh">1.45</span></label>
+        <input type="range" id="rngLh" min="1.2" max="1.8" step="0.05" value="1.45" oninput="updateLayout()">
+      </div>
+      <div class="pv-ctrl">
+        <label>Ukuran Huruf Tabel <span id="lblTblFont">9.2pt</span></label>
+        <input type="range" id="rngTblFont" min="7.5" max="11" step="0.1" value="9.2" oninput="updateLayout()">
+      </div>
+      <div class="pv-ctrl">
+        <label>Padding Baris Tabel <span id="lblTblPad">6px</span></label>
+        <input type="range" id="rngTblPad" min="2" max="12" step="1" value="6" oninput="updateLayout()">
+      </div>
+
+      <button type="button" style="width:100%;margin-top:6px;padding:7px;border:0;border-radius:5px;background:#334155;color:#fff;cursor:pointer;font:600 12px Arial" onclick="resetLayout()">Reset Tata Letak</button>
+
+      <div class="pv-ctrl-note">
+        <b>Tips Navigasi:</b><br>
+        • Seret kanvas untuk menggeser halaman.<br>
+        • <b>Ctrl + Scroll</b> untuk zoom.<br>
+        • Klik ganda kanvas untuk posisi awal.<br>
+        • Saat jumlah baris melebihi 1 halaman A4, tabel otomatis terbagi rapi ke halaman berikutnya dengan kop surat, header tabel, dan footer tetap muncul di setiap halaman.
+      </div>
+    </div>
+    <div id="pvViewport">
+      <div id="pvStage"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const $$=s=>Array.from(document.querySelectorAll(s));
+const PAGE_HEIGHT=1122;
+
+let lastEditable=null;
+document.addEventListener('focusin',e=>{
+  const el=e.target.closest&&e.target.closest('[contenteditable="true"]');
+  if(el)lastEditable=el;
+});
+
+/* Rich text formatting: Bold, Italic, Underline */
+function execFmt(cmd){
+  if(!lastEditable)return;
+  lastEditable.focus();
+  document.execCommand(cmd,false,null);
+  syncToolbarState();
+}
+
+/* Office-standard alignment for the active cell/paragraph/block */
+function applyAlign(align){
+  let target=lastEditable;
+  if(!target){
+    const sel=window.getSelection();
+    if(sel&&sel.anchorNode){
+      const node=sel.anchorNode.nodeType===1?sel.anchorNode:sel.anchorNode.parentElement;
+      if(node)target=node.closest('[contenteditable="true"]');
+    }
+  }
+  if(!target)return;
+  target.style.textAlign=align;
+  lastEditable=target;
+  syncToolbarState();
+}
+
+function syncToolbarState(){
+  try{
+    $('#btnBold').classList.toggle('active',document.queryCommandState('bold'));
+    $('#btnItalic').classList.toggle('active',document.queryCommandState('italic'));
+    $('#btnUnderline').classList.toggle('active',document.queryCommandState('underline'));
+  }catch(_e){}
+  const alignMap={left:'#btnAlignLeft',center:'#btnAlignCenter',right:'#btnAlignRight',justify:'#btnAlignJustify'};
+  Object.values(alignMap).forEach(sel=>$(sel).classList.remove('active'));
+  if(lastEditable){
+    const ta=(lastEditable.style.textAlign||getComputedStyle(lastEditable).textAlign||'left').toLowerCase();
+    const norm=ta==='start'?'left':(ta==='end'?'right':ta);
+    if(alignMap[norm])$(alignMap[norm]).classList.add('active');
+  }
+}
+
+document.addEventListener('selectionchange',syncToolbarState);
+document.addEventListener('keyup',syncToolbarState);
+document.addEventListener('mouseup',syncToolbarState);
+
+function updateRowCount(){
+  const n=$$('#wpBody tr').length;
+  const el=$('#rowCountLbl');
+  if(el)el.textContent=n;
+}
+
+function addRow(){
+  const tbody=$('#wpBody');
+  const nextNo=tbody.rows.length+1;
+  const tr=document.createElement('tr');
+  tr.innerHTML=
+    '<td class="col-no" style="text-align:center" contenteditable="true">'+nextNo+'</td>'+
+    '<td class="col-nama" style="text-align:left" contenteditable="true"><b>Nama Wajib Pajak Baru</b></td>'+
+    '<td class="col-alamat" style="text-align:left" contenteditable="true">Alamat lengkap wajib pajak</td>'+
+    '<td class="col-status" style="text-align:left" contenteditable="true">Akses Database Tertutup</td>'+
+    '<td class="col-rekom" style="text-align:left" contenteditable="true">Mohon Diberikan Surat Permintaan Akses<button type="button" class="row-del noprint" title="Hapus baris ini" onclick="deleteRow(this)">×</button></td>';
+  tbody.appendChild(tr);
+  updateRowCount();
+  tr.querySelector('.col-nama').focus();
+}
+
+function removeLastRow(){
+  const tbody=$('#wpBody');
+  if(tbody.rows.length<=1){alert('Minimal harus ada 1 baris data.');return;}
+  tbody.deleteRow(tbody.rows.length-1);
+  updateRowCount();
+}
+
+function deleteRow(btn){
+  const tbody=$('#wpBody');
+  if(tbody.rows.length<=1){alert('Minimal harus ada 1 baris data.');return;}
+  const tr=btn.closest('tr');
+  if(tr)tr.remove();
+  renumberRows();
+  updateRowCount();
+}
+
+function renumberRows(){
+  $$('#wpBody tr').forEach((tr,i)=>{
+    const cell=tr.querySelector('.col-no');
+    if(cell)cell.textContent=String(i+1);
+  });
+}
+
+function handleSigUpload(e){
+  const file=e.target.files&&e.target.files[0];
+  if(!file)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    const img=$('#sigImg');
+    img.src=ev.target.result;
+    img.style.display='block';
+    $('#sigDelBtn').style.display='inline-block';
+    if(pvState.open)renderPreviewPages();
+  };
+  reader.readAsDataURL(file);
+  e.target.value='';
+}
+
+function clearSig(){
+  const img=$('#sigImg');
+  img.src='';
+  img.style.display='none';
+  $('#sigDelBtn').style.display='none';
+  if(pvState.open)renderPreviewPages();
+}
+
+/* Create an empty A4 page shell with exact Subaga kop surat and footer */
+function createPageShell(){
+  const page=document.createElement('div');
+  page.className='page';
+  const hd=document.createElement('div');
+  hd.className='hd';
+  const logoWrap=document.createElement('div');
+  logoWrap.className='logo-wrap';
+  const logo=document.createElement('img');
+  logo.className='logo';
+  logo.src=$('#logoImg').src;
+  logo.alt='Subaga Mitra Solusi';
+  logoWrap.appendChild(logo);
+  const content=document.createElement('div');
+  content.className='content';
+  const ft=document.createElement('div');
+  ft.className='ft';
+  ft.style.textAlign=$('#footerBlock').style.textAlign||'center';
+  ft.innerHTML=$('#footerBlock').innerHTML;
+  page.appendChild(hd);
+  page.appendChild(logoWrap);
+  page.appendChild(content);
+  page.appendChild(ft);
+  return {page,content,ft};
+}
+
+function cleanNodeForPrint(node){
+  const c=node.cloneNode(true);
+  c.removeAttribute('id');
+  c.querySelectorAll('.noprint').forEach(el=>el.remove());
+  c.querySelectorAll('[contenteditable]').forEach(el=>el.removeAttribute('contenteditable'));
+  if(c.hasAttribute&&c.hasAttribute('contenteditable'))c.removeAttribute('contenteditable');
+  return c;
+}
+
+/* Build paginated A4 pages inside targetContainer */
+function buildPaginatedPages(targetContainer){
+  targetContainer.innerHTML='';
+  const wasHidden=getComputedStyle(targetContainer).display==='none';
+  const prevCss=targetContainer.style.cssText;
+  if(wasHidden){
+    targetContainer.style.cssText='display:block!important;position:fixed!important;left:-9999px!important;top:0!important;width:794px!important;visibility:hidden!important;';
+  }
+
+  const createTableShell=()=>{
+    const tbl=document.createElement('table');
+    tbl.className='wp-tbl';
+    tbl.style.margin='6px 0 12px';
+    const cg=$('#wpColgroup');
+    if(cg)tbl.appendChild(cleanNodeForPrint(cg));
+    const thead=cleanNodeForPrint($('#wpTable thead'));
+    tbl.appendChild(thead);
+    const tbody=document.createElement('tbody');
+    tbl.appendChild(tbody);
+    return {tbl,tbody};
+  };
+
+  let pages=[];
+  let cur=createPageShell();
+  targetContainer.appendChild(cur.page);
+  pages.push(cur);
+
+  const isOverflowing=shell=>shell.page.scrollHeight>PAGE_HEIGHT+1;
+
+  ['#metaTbl','#recipientBlock','#salutationBlock','#openingBlock'].forEach(sel=>{
+    const el=$(sel);
+    if(el)cur.content.appendChild(cleanNodeForPrint(el));
+  });
+
+  const srcRows=$$('#wpBody tr');
+  let tblObj=createTableShell();
+  cur.content.appendChild(tblObj.tbl);
+
+  srcRows.forEach(srcTr=>{
+    const tr=cleanNodeForPrint(srcTr);
+    tblObj.tbody.appendChild(tr);
+    if(isOverflowing(cur)&&tblObj.tbody.rows.length>1){
+      tblObj.tbody.removeChild(tr);
+      cur=createPageShell();
+      targetContainer.appendChild(cur.page);
+      pages.push(cur);
+      tblObj=createTableShell();
+      cur.content.appendChild(tblObj.tbl);
+      tblObj.tbody.appendChild(tr);
+    }
+  });
+
+  const closingClone=cleanNodeForPrint($('#closingBlock'));
+  const sigClone=cleanNodeForPrint($('#sigBlock'));
+  const sigImgClone=sigClone.querySelector('img');
+  if(sigImgClone&&!$('#sigImg').getAttribute('src'))sigImgClone.remove();
+
+  const tailWrap=document.createElement('div');
+  tailWrap.appendChild(closingClone);
+  tailWrap.appendChild(sigClone);
+  cur.content.appendChild(tailWrap);
+
+  if(isOverflowing(cur)){
+    cur.content.removeChild(tailWrap);
+    cur=createPageShell();
+    targetContainer.appendChild(cur.page);
+    pages.push(cur);
+    cur.content.appendChild(tailWrap);
+  }
+
+  if(wasHidden){
+    targetContainer.style.cssText=prevCss;
+  }
+  return pages.length;
+}
+
+function printPdf(){
+  const pc=$('#printContainer');
+  buildPaginatedPages(pc);
+  window.print();
+}
+
+/* Preview PDF modal & interactive pan/zoom */
+const pvState={open:false,zoom:0.85,panX:0,panY:0,dragging:false,startX:0,startY:0,origX:0,origY:0,guides:false};
+
+function renderPreviewPages(){
+  const stage=$('#pvStage');
+  const count=buildPaginatedPages(stage);
+  $('#pvPageCount').textContent=count+' Hal';
+  applyPvTransform();
+}
+
+function openPdfPreview(){
+  pvState.open=true;
+  $('#pvModal').classList.add('open');
+  renderPreviewPages();
+  requestAnimationFrame(()=>fitPvZoom());
+}
+
+function closePdfPreview(){
+  pvState.open=false;
+  $('#pvModal').classList.remove('open');
+}
+
+function applyPvTransform(){
+  const stage=$('#pvStage');
+  stage.style.transform='translate('+pvState.panX+'px,'+pvState.panY+'px) scale('+pvState.zoom+')';
+  $('#pvZoomLbl').textContent=Math.round(pvState.zoom*100)+'%';
+}
+
+function zoomPv(delta){
+  pvState.zoom=Math.max(0.35,Math.min(2.2,pvState.zoom+delta));
+  applyPvTransform();
+}
+
+function fitPvZoom(){
+  const vp=$('#pvViewport');
+  const w=vp.clientWidth||800;
+  const z=Math.max(0.4,Math.min(1.1,(w-64)/842));
+  pvState.zoom=z;
+  const scaledW=842*z;
+  pvState.panX=Math.max(0,(w-scaledW)/2);
+  pvState.panY=8;
+  applyPvTransform();
+}
+
+function toggleGuides(){
+  pvState.guides=!pvState.guides;
+  $('#pvStage').classList.toggle('show-guides',pvState.guides);
+  $('#btnGuides').classList.toggle('active',pvState.guides);
+}
+
+function updateLayout(){
+  const root=document.documentElement;
+  const padX=$('#rngPadX').value;
+  const top=$('#rngTop').value;
+  const ftPad=$('#rngFtPad').value;
+  const font=$('#rngFont').value;
+  const lh=$('#rngLh').value;
+  const tblFont=$('#rngTblFont').value;
+  const tblPad=$('#rngTblPad').value;
+
+  root.style.setProperty('--doc-pad-x',padX+'px');
+  root.style.setProperty('--doc-pad-right',padX+'px');
+  root.style.setProperty('--doc-top',top+'px');
+  root.style.setProperty('--doc-ft-pad',ftPad+'px');
+  root.style.setProperty('--doc-font',font+'pt');
+  root.style.setProperty('--doc-lh',lh);
+  root.style.setProperty('--tbl-font',tblFont+'pt');
+  root.style.setProperty('--tbl-pad-y',tblPad+'px');
+
+  $('#lblPadX').textContent=padX+'px';
+  $('#lblTop').textContent=top+'px';
+  $('#lblFtPad').textContent=ftPad+'px';
+  $('#lblFont').textContent=font+'pt';
+  $('#lblLh').textContent=lh;
+  $('#lblTblFont').textContent=tblFont+'pt';
+  $('#lblTblPad').textContent=tblPad+'px';
+
+  if(pvState.open)renderPreviewPages();
+}
+
+function resetLayout(){
+  $('#rngPadX').value=64;
+  $('#rngTop').value=8;
+  $('#rngFtPad').value=42;
+  $('#rngFont').value=10;
+  $('#rngLh').value=1.45;
+  $('#rngTblFont').value=9.2;
+  $('#rngTblPad').value=6;
+  updateLayout();
+}
+
+function exportHtml(){
+  const clone=document.documentElement.cloneNode(true);
+  const pc=clone.querySelector('#printContainer');
+  if(pc)pc.innerHTML='';
+  const pvm=clone.querySelector('#pvModal');
+  if(pvm)pvm.classList.remove('open');
+  const stage=clone.querySelector('#pvStage');
+  if(stage)stage.innerHTML='';
+  const blob=new Blob(['<!DOCTYPE html>\n'+clone.outerHTML],{type:'text/html;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='Surat_Informasi_Kendala_Wajib_Pajak_Kab_Cirebon.html';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+}
+
+function exportWord(){
+  const logoSrc=$('#logoImg').src;
+  const metaHtml=cleanNodeForPrint($('#metaTbl')).outerHTML;
+  const recipientHtml=cleanNodeForPrint($('#recipientBlock')).outerHTML;
+  const salutationHtml=cleanNodeForPrint($('#salutationBlock')).outerHTML;
+  const openingHtml=cleanNodeForPrint($('#openingBlock')).outerHTML;
+  const tableHtml=cleanNodeForPrint($('#wpTable')).outerHTML;
+  const closingHtml=cleanNodeForPrint($('#closingBlock')).outerHTML;
+  const sigWrap=cleanNodeForPrint($('#sigBlock'));
+  const sigImg=sigWrap.querySelector('img');
+  if(sigImg&&!$('#sigImg').getAttribute('src'))sigImg.remove();
+  const ftHtml=$('#footerBlock').innerHTML;
+
+  const docHtml=
+    '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">'+
+    '<head><meta charset="utf-8"><title>Surat Informasi Kendala Tapping Box</title>'+
+    '<style>'+
+    '@page{size:A4;margin:1.2cm 1.6cm 1.4cm 1.6cm;}'+
+    'body{font-family:"Times New Roman",serif;font-size:10pt;color:#000;line-height:1.4;}'+
+    '.kop-bar-red{height:5px;background:#ec3237;font-size:1px;line-height:1px;}'+
+    '.kop-bar-org{height:24px;background:#f69633;font-size:1px;line-height:1px;}'+
+    'table.wp-tbl{width:100%;border-collapse:collapse;font-size:9pt;margin:10px 0;color:#000;}'+
+    'table.wp-tbl th{background:#0F294A;color:#fff;border:1px solid #0F294A;padding:6px 5px;font-weight:bold;text-align:center;}'+
+    'table.wp-tbl td{border:1px solid #cbd5e1;padding:5px;vertical-align:top;color:#000;}'+
+    'table.wp-tbl thead th.col-status{color:#fff;}'+
+    '.meta-tbl{width:100%;border-collapse:collapse;margin-bottom:10px;}'+
+    '.meta-tbl td{border:0;padding:1.5px 0;vertical-align:top;color:#000;}'+
+    '.meta-date{text-align:right;}'+
+    '.body-p,.closing-p{text-align:justify;color:#000;}'+
+    '.ft{text-align:center;font-size:9.5pt;margin-top:28px;border-top:1px solid #e2e8f0;padding-top:8px;color:#000;}'+
+    '</style></head><body>'+
+    '<div class="kop-bar-red">&nbsp;</div><div class="kop-bar-org">&nbsp;</div>'+
+    '<p style="margin:10px 0 12px"><img src="'+logoSrc+'" width="180" alt="Subaga"></p>'+
+    metaHtml+recipientHtml+salutationHtml+openingHtml+tableHtml+closingHtml+
+    '<table style="width:100%;border:0;margin-top:22px"><tr><td style="width:55%;border:0"></td><td style="border:0">'+sigWrap.querySelector('.sig-box').innerHTML+'</td></tr></table>'+
+    '<div class="ft">'+ftHtml+'</div>'+
+    '</body></html>';
+
+  const blob=new Blob(['\ufeff',docHtml],{type:'application/msword'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='Surat_Informasi_Kendala_Wajib_Pajak_Kab_Cirebon.doc';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+}
+
+/* Pan / Zoom Pointer Events */
+(()=>{
+  const vp=$('#pvViewport');
+  vp.addEventListener('pointerdown',e=>{
+    if(e.button!==0)return;
+    pvState.dragging=true;
+    pvState.startX=e.clientX;
+    pvState.startY=e.clientY;
+    pvState.origX=pvState.panX;
+    pvState.origY=pvState.panY;
+    vp.classList.add('dragging');
+    vp.setPointerCapture(e.pointerId);
+  });
+  vp.addEventListener('pointermove',e=>{
+    if(!pvState.dragging)return;
+    pvState.panX=pvState.origX+(e.clientX-pvState.startX);
+    pvState.panY=pvState.origY+(e.clientY-pvState.startY);
+    applyPvTransform();
+  });
+  const endDrag=e=>{
+    if(!pvState.dragging)return;
+    pvState.dragging=false;
+    vp.classList.remove('dragging');
+    if(e&&e.pointerId!==undefined&&vp.hasPointerCapture(e.pointerId))vp.releasePointerCapture(e.pointerId);
+  };
+  vp.addEventListener('pointerup',endDrag);
+  vp.addEventListener('pointercancel',endDrag);
+  vp.addEventListener('dblclick',()=>fitPvZoom());
+  vp.addEventListener('wheel',e=>{
+    e.preventDefault();
+    if(e.ctrlKey||e.metaKey){
+      zoomPv(e.deltaY<0?0.08:-0.08);
+    }else if(e.shiftKey){
+      pvState.panX-=e.deltaY;
+      applyPvTransform();
+    }else{
+      pvState.panX-=e.deltaX;
+      pvState.panY-=e.deltaY;
+      applyPvTransform();
+    }
+  },{passive:false});
+  window.addEventListener('keydown',e=>{
+    if(!pvState.open)return;
+    if(e.key==='Escape')closePdfPreview();
+    else if(e.key==='+'||e.key==='=')zoomPv(0.1);
+    else if(e.key==='-')zoomPv(-0.1);
+  });
+})();
+
+/* Draggable column resizing (keeps total width 100%) */
+const DEFAULT_COL_WIDTHS=[6,24,28,20,22];
+
+function initColResizers(){
+  const ths=$$('#wpTable thead th');
+  ths.forEach((th,idx)=>{
+    th.querySelectorAll('.col-resizer').forEach(r=>r.remove());
+    if(idx===ths.length-1)return;
+    const handle=document.createElement('div');
+    handle.className='col-resizer noprint';
+    handle.setAttribute('contenteditable','false');
+    handle.title='Seret untuk mengatur lebar kolom';
+    handle.addEventListener('pointerdown',e=>startColResize(e,idx,handle));
+    th.appendChild(handle);
+  });
+}
+
+function startColResize(e,idx,handle){
+  e.preventDefault();
+  e.stopPropagation();
+  const cols=$$('#wpColgroup col');
+  const tbl=$('#wpTable');
+  const tblWidth=tbl.getBoundingClientRect().width||666;
+  const startX=e.clientX;
+  const wA=parseFloat(cols[idx].style.width)||DEFAULT_COL_WIDTHS[idx];
+  const wB=parseFloat(cols[idx+1].style.width)||DEFAULT_COL_WIDTHS[idx+1];
+  const minA=idx===0?5:10;
+  const minB=10;
+  handle.classList.add('dragging');
+  document.body.classList.add('col-resizing');
+  handle.setPointerCapture(e.pointerId);
+
+  const onMove=ev=>{
+    const dxPct=((ev.clientX-startX)/tblWidth)*100;
+    let newA=wA+dxPct;
+    let newB=wB-dxPct;
+    if(newA<minA){newB-=minA-newA;newA=minA;}
+    if(newB<minB){newA-=minB-newB;newB=minB;}
+    cols[idx].style.width=newA.toFixed(2)+'%';
+    cols[idx+1].style.width=newB.toFixed(2)+'%';
+  };
+  const onUp=ev=>{
+    handle.classList.remove('dragging');
+    document.body.classList.remove('col-resizing');
+    if(handle.hasPointerCapture(ev.pointerId))handle.releasePointerCapture(ev.pointerId);
+    handle.removeEventListener('pointermove',onMove);
+    handle.removeEventListener('pointerup',onUp);
+    handle.removeEventListener('pointercancel',onUp);
+    if(pvState.open)renderPreviewPages();
+  };
+  handle.addEventListener('pointermove',onMove);
+  handle.addEventListener('pointerup',onUp);
+  handle.addEventListener('pointercancel',onUp);
+}
+
+function resetColWidths(){
+  const cols=$$('#wpColgroup col');
+  DEFAULT_COL_WIDTHS.forEach((w,i)=>{if(cols[i])cols[i].style.width=w+'%';});
+  if(pvState.open)renderPreviewPages();
+}
+
+initColResizers();
+updateRowCount();
+</script>
+</body>
+</html>
